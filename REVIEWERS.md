@@ -1,7 +1,7 @@
 # Review Disclosure
 
 Work: PP-SPEC-005 · Witness Protocol Specification
-Licensor: Nebulonium, Inc., dba HACKERverse (Proof Protocol)
+Licensor: Craig Thomas Ellrod (Proof Protocol)
 
 ## Declaration
 

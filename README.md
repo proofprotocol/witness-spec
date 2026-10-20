@@ -206,10 +206,10 @@ A conforming implementation MUST be able to ignore an unknown extension and stil
 
 ## 8. Authors
 
-Craig Ellrod, Founder & CEO, Nebulonium, Inc. (d/b/a HACKERverse)  
+Craig Thomas Ellrod  
 Castle Rock, Colorado  
 2026-07-13
 
 ---
 
-*Apache License 2.0 - Attribution to Craig Ellrod / Nebulonium, Inc. required.*
+*Apache License 2.0 - Attribution to Craig Thomas Ellrod required.*
