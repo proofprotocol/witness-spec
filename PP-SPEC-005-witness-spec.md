@@ -186,10 +186,10 @@ A Certified Run is conformant with the Witness Protocol if:
 
 ## 8. Authors
 
-Craig Ellrod  
+Craig Thomas Ellrod  
 Castle Rock, Colorado  
 2026-07-13
 
 ---
 
-*Apache License 2.0 - Attribution to Craig Ellrod required.*
+*Apache License 2.0 - Attribution to Craig Thomas Ellrod required.*
